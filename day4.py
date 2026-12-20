@@ -36,29 +36,6 @@ def cost_func(s):
 
     return len(s)
 
-
-    """groups = []
-    for 
-    
-    pattern = []
-    i = 0
-    while i < len(s):
-        if len(pattern) == 0:
-            pattern.append(s[i])
-        else:
-            p_i = i % len(pattern)
-            if pattern[p_i] == "?" and s[i] != "?":
-                pattern[p_i] = s[i]
-                i = 0
-                continue
-            elif s[i] != "?" and pattern[p_i] != s[i]:
-                pattern.insert(p_i, s[i])
-                i = 0
-                continue
-                
-        i += 1 """
-    return len(pattern)
-
 sum = 0
 for d in data:
     sum += cost_func(d)
